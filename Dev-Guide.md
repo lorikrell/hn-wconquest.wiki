@@ -1,13 +1,3 @@
-# Guide to Modifying this Addon
-
-Created and maintained by Sonceri. This is not perfect or a pro developer guide. But it does track how to update and add content.
-Preview this file with a markdown viewer for easier to read.
-
-**Recommended Addons:** 
-
-* TextureAtlasViewer (/tav) - Provides a quick way to find image options accessible by HandyNotes, searchable
-* Coordinates addon - I recommend Coordinates by TomCat's Tours.
-
 **Recommended Macro:** 
 
 To make life easier, create a macro in WoW and add it to your bars to get the coords of your precise location. Here is the macro:
