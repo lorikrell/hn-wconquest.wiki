@@ -7,12 +7,15 @@ See the topics in this guide to add content and map entries. The guide and conte
 ## Recommended Addons
 
 * [TextureAtlasViewer](https://www.curseforge.com/wow/addons/textureatlasviewer) (/tav) - Provides a quick way to find image options accessible by HandyNotes, searchable. See the [Art Reference](https://github.com/lorikrell/hn-wconquest/wiki/Image-Reference) for images collected through this addon.
-* Coordinates addon - I recommend [Coordinates by TomCat's Tours](https://www.curseforge.com/wow/addons/coordinates).
+* [Texture Browser](https://www.curseforge.com/wow/addons/texture-browser) for icons
+* Coordinates addon - I recommend [Coordinates by TomCat's Tours](https://www.curseforge.com/wow/addons/coordinates) and a macro
 
 ## Recommended Websites
 
-* [UiMapIds](https://wow.gamepedia.com/UiMapID)
+* [UiMapIds](https://wow.gamepedia.com/UiMapID) for adding zones and dungeons
+* [Hex colors for WoW](https://pixelimperfectdotcom.wordpress.com/2013/09/05/all-world-of-warcraft-hex-color-codes/) & [RBG decimal colors](https://tug.org/pracjourn/2007-4/walden/color.pdf)
 * [Guide: WoW Compatible Images](https://authors.curseforge.com/forums/world-of-warcraft/tips-faqs-and-guides/215633-guide-wow-compatible-images)
+* [WoW Icons](https://www.wowhead.com/icons)
 
 ## Recommended Macros
 
