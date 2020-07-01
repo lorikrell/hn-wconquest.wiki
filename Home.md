@@ -1,4 +1,4 @@
-Welcome to the HandyNotes - Warcraft Conquest (hn-wconquest) wiki!
+Welcome to the [HandyNotes - Warcraft Conquest](https://www.curseforge.com/wow/addons/handynotes-warcraft-conquest) (hn-wconquest) wiki!
 
 Created and maintained by Sonceri of Moon Guard US. This is not perfect or a pro developer guide. But it does track how to update and add content to this addon.
 
