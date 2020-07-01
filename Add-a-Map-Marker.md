@@ -8,7 +8,17 @@ Time to do the FUN stuff! Adding entries is so much fun! You will edit files sav
 
     * 8 digit coordinates - Location to display the icon on the map
     * label - Name of the event
-    * icon for event - Add an event icon as true
+    * icon for event - Add an event icon as true, choose ONE of the following:
+        
+        * event = [boolean], -- ICON event location
+        * battle = [boolean], -- ICON battle event location
+        * naval = [boolean], -- ICON water/vehicle fight location
+        * horror = [boolean], -- ICON horror event location
+        * magic = [boolean], -- ICON magic investigation event location
+        * medic = [boolean], -- ICON medical event location
+        * report = [boolean], -- ICON escort/report event location
+        * stealth = [boolean], -- ICON stealth/scout event location 
+        
     * npc - Name(s) of the Dungeon Master
     * eventtype - What the event is
     * attendee - Number size for the event
