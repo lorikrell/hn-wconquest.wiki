@@ -1,6 +1,7 @@
 Time to do the FUN stuff! Adding entries is so much fun! You will edit files saved in the *data* folder. For this example, I am using the *data-northrend.lua* file. You can add more, but that will require more additions and code updates (see [Add New Map File](#add-new-map-file)).
 
 Event types:
+
 ![](http://gamerchic.org/warcraft-conquest/assets/images/handy/event-types.png)
 
 1. Come up with a location, or find one that already exists in game! For this example, I am adding an event entry.
