@@ -1,5 +1,8 @@
 Time to do the FUN stuff! Adding entries is so much fun! You will edit files saved in the *data* folder. For this example, I am using the *data-northrend.lua* file. You can add more, but that will require more additions and code updates (see [Add New Map File](#add-new-map-file)).
 
+Event types:
+![](http://gamerchic.org/warcraft-conquest/assets/images/handy/event-types.png)
+
 1. Come up with a location, or find one that already exists in game! For this example, I am adding an event entry.
 2. Log in to WoW and roam to a place you want to use. I head to the Carrion Fields of Dragonblight. There is a ruined keep with a horrid abomination inside. Great place to hold an event!
 3. Come up with event specifics: name, number of people attending, date/time, etc. 
