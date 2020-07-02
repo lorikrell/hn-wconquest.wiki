@@ -145,4 +145,6 @@ See the Artifacts list in /tav, search runes
 
 ## Custom Images
 
+The following icons are custom images using World of Warcraft Atlas images, icons, and Warcraft 3 Reforged.
+
 ![](http://gamerchic.org/warcraft-conquest/assets/images/handy/icons-list.png)
