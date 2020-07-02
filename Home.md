@@ -28,3 +28,17 @@ When clicked, it will display coordinates and zone. For example: Dragonblight 46
 ![](http://gamerchic.org/warcraft-conquest/assets/images/handy/handy1.png)
 
 ![](http://gamerchic.org/warcraft-conquest/assets/images/handy/icons-list.png)
+
+## About This Dork
+
+I'm Sonceri MG-US Horde Hunter (also play Vailren, so many hunters). For art and twitter, I'm Loriolio, used to go by Yanamari. If you see the repo or follow my art, I am Lori Krell. Nice to meet ya!
+
+I am a Senior Tech Writer at Riot Games, delving into API docs, how to guides, etc. Been playing WoW since vanilla beta. Been writing addons only since June 2020. Been DMing and writing with Warcraft Conquest for almost a year. I love graphics, art, and now building ingame stuff for DMs and Players!
+
+My GOAL: TRP3 Extended Campaigns + HandyNotes maps working together to give players incredible experiences!
+
+### How the Sausage is Made
+
+* [TRP3 Campaign How To](https://docs.google.com/document/d/1K9PPYNlxJewAzj_vjUgnJjqwFeddC6utznpOMMM94OY) in progress
+* [Homebrewery Warcraft Templates](https://homebrewery.naturalcrit.com/user/sonceri)
+TRP3 Extended Guide (inprogress)
