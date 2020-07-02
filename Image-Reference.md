@@ -142,3 +142,7 @@ See the Artifacts list in /tav, search runes
 | blue rune circle | ChallengeMode-Runes-GlowSmall |
 | blue circle | ChallengeMode-Runes-InnerCircleGlow |
 | blue rune | heartofazeroth-slot-minor-unactivated-rune |
+
+## Custom Images
+
+![](http://gamerchic.org/warcraft-conquest/assets/images/handy/icons-list.png)
