@@ -26,3 +26,5 @@ To make life easier, create a macro in WoW and add it to your bars to get the co
 When clicked, it will display coordinates and zone. For example: Dragonblight 46.34 69.49. This is used when adding map points.
 
 ![](http://gamerchic.org/warcraft-conquest/assets/images/handy/handy1.png)
+
+![](http://gamerchic.org/warcraft-conquest/assets/images/handy/icons-list.png)
