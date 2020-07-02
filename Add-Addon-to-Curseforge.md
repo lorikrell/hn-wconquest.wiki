@@ -44,9 +44,9 @@ This kicks off a Curseforge build. Go to Curseforge!
 
 1. Open your project on Curseforge. 
 2. Click **File**. Click the link to the latest release file, make sure it is the version you set up for the release in GitHub.
-3. Click Edit. 
+3. Click **Edit**. 
 4. Make any changes and edits. Make sure to edit the **Supported WoW Versions**! This is important! 
-5. Click Update File.
+5. Click **Update File**.
 
 It will go through an approval process. If approved, the file should display on the Twitch app and Curseforge, ready for the world!
 
