@@ -145,6 +145,6 @@ See the Artifacts list in /tav, search runes
 
 ## Custom Images
 
-The following icons are "Northrend Campaign" custom images using World of Warcraft Atlas images, WoW icons, and Warcraft 3 Reforged icons.
+The following icons are "Northrend Campaign" custom images using World of Warcraft Atlas images, [WoW icons](https://www.wowhead.com/icons), and [Warcraft 3 Reforged](https://wow.gamepedia.com/Category:Warcraft_III_Reforged_icons) icons.
 
 ![](http://gamerchic.org/warcraft-conquest/assets/images/handy/icons-list.png)
