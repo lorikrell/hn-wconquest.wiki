@@ -39,6 +39,8 @@ My GOAL: TRP3 Extended Campaigns + HandyNotes maps working together to give play
 
 ### How the Sausage is Made
 
+* HandyNotes - THIS WIKI! HI!
 * [TRP3 Campaign How To](https://docs.google.com/document/d/1K9PPYNlxJewAzj_vjUgnJjqwFeddC6utznpOMMM94OY) in progress
 * [Homebrewery Warcraft Templates](https://homebrewery.naturalcrit.com/user/sonceri)
-TRP3 Extended Guide (inprogress)
+* [Warmachine Vehicle Battles](https://docs.google.com/document/d/14AALFTBokze8lDjK50nEODHhbgbj3ZNhvFIKiJbWEeM) how to run these using Maxen's awesome stuff
+* Various Photoshop goodies, ping me
