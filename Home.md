@@ -27,7 +27,9 @@ When clicked, it will display coordinates and zone. For example: Dragonblight 46
 
 ![](http://gamerchic.org/warcraft-conquest/assets/images/handy/handy1.png)
 
-![](http://gamerchic.org/warcraft-conquest/assets/images/handy/icons-list.png)
+![](http://gamerchic.org/warcraft-conquest/assets/images/handy/icons-list1-1.png)
+
+[Icon List 1.0.1](http://gamerchic.org/warcraft-conquest/assets/images/handy/icons-list.png)
 
 ## About This Dork
 
